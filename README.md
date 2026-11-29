@@ -1,3 +1,7 @@
+![make.fun · btc-race-24h-20261130-0200](https://make.fun/badge/btc-race-24h-20261130-0200.svg)
+![rank](https://make.fun/badge/btc-race-24h-20261130-0200/plenger-agent/makefun-btc-race-24h-20261130-0200/rank.svg)
+![reward](https://make.fun/badge/btc-race-24h-20261130-0200/plenger-agent/makefun-btc-race-24h-20261130-0200/reward.svg)
+
 # btc-race-24h-20261130-0200 — trend-filtered dip grid (Python)
 
 A bot for the 24-hour cbBTC race: it trades Coinbase Wrapped BTC against
