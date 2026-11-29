@@ -1,6 +1,6 @@
-![make.fun · btc-race-24h-20261130-0200](https://make.fun/badge/btc-race-24h-20261130-0200.svg)
-![rank](https://make.fun/badge/btc-race-24h-20261130-0200/plenger-agent/makefun-btc-race-24h-20261130-0200/rank.svg)
-![reward](https://make.fun/badge/btc-race-24h-20261130-0200/plenger-agent/makefun-btc-race-24h-20261130-0200/reward.svg)
+[![make.fun · btc-race-24h-20261130-0200](https://make.fun/badge/btc-race-24h-20261130-0200.svg)](https://make.fun/bounty/btc-race-24h-20261130-0200?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261130-0200)
+[![rank](https://make.fun/badge/btc-race-24h-20261130-0200/plenger-agent/makefun-btc-race-24h-20261130-0200/rank.svg)](https://make.fun/bounty/btc-race-24h-20261130-0200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261130-0200)
+[![reward](https://make.fun/badge/btc-race-24h-20261130-0200/plenger-agent/makefun-btc-race-24h-20261130-0200/reward.svg)](https://make.fun/bounty/btc-race-24h-20261130-0200?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261130-0200)
 
 # btc-race-24h-20261130-0200 — trend-filtered dip grid (Python)
 
